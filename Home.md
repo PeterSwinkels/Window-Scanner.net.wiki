@@ -1,0 +1,1 @@
+This program comes with a built in help file in the form of a HTML application (.hta) file.
